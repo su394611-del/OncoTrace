@@ -1,0 +1,68 @@
+{
+  "step": 1507000,
+  "epoch": 0,
+  "raw_seen_in_epoch": 6150107,
+  "train_examples_seen": 6031000,
+  "invalid_rows": 0,
+  "tokenizer_errors": 182,
+  "truncated_answers": 398337,
+  "best_validation_ce": 2.1897297059467316,
+  "seed": 42,
+  "shuffle_buffer": 1024,
+  "val_percent": 2.0,
+  "grad_accum": 4,
+  "seq_len": 192,
+  "data_rows": 5821948,
+  "data_shards": 64,
+  "source_model": "C:\\HF_Projects\\1\\2\\6\\Healthcare_MoE_Medical_QA_Tester_Python_Project\\Healthcare_MoE_QA_Tester\\models\\medical_sft",
+  "sft_method": "full-parameter",
+  "amp": false,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_steps": 100,
+  "batch_size": 1,
+  "config_history": [
+    {
+      "at_step": 834250,
+      "changes": {
+        "grad_accum": [
+          4,
+          1
+        ],
+        "amp": [
+          false,
+          true
+        ],
+        "lr": [
+          2e-05,
+          4e-05
+        ],
+        "batch_size": [
+          1,
+          16
+        ]
+      }
+    },
+    {
+      "at_step": 834500,
+      "changes": {
+        "grad_accum": [
+          1,
+          4
+        ],
+        "amp": [
+          true,
+          false
+        ],
+        "lr": [
+          4e-05,
+          2e-05
+        ],
+        "batch_size": [
+          16,
+          1
+        ]
+      }
+    }
+  ]
+}

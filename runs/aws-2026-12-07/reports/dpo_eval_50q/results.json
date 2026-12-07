@@ -1,0 +1,77 @@
+{
+  "v1_released": {
+    "ref_ppl": {
+      "all": 13.127,
+      "oncology": 13.108,
+      "cancer_immunology": 9.63,
+      "cancer_vaccine": 23.08
+    },
+    "f1": 0.3541,
+    "rougeL": 0.2803,
+    "eos": 0.92,
+    "len": 61.8,
+    "rep4": 0.142,
+    "params": 38779008,
+    "sec": 22
+  },
+  "pubmed_pt": {
+    "ref_ppl": {
+      "all": 10.119,
+      "oncology": 10.242,
+      "cancer_immunology": 7.188,
+      "cancer_vaccine": 15.137
+    },
+    "f1": 0.3573,
+    "rougeL": 0.2704,
+    "eos": 0.88,
+    "len": 71.42,
+    "rep4": 0.1949,
+    "params": 40566936,
+    "sec": 30
+  },
+  "sft_best_step1": {
+    "ref_ppl": {
+      "all": 10.127,
+      "oncology": 10.251,
+      "cancer_immunology": 7.194,
+      "cancer_vaccine": 15.139
+    },
+    "f1": 0.3561,
+    "rougeL": 0.2713,
+    "eos": 0.9,
+    "len": 71.84,
+    "rep4": 0.2091,
+    "params": 40566936,
+    "sec": 32
+  },
+  "sft_final": {
+    "ref_ppl": {
+      "all": 11.541,
+      "oncology": 12.002,
+      "cancer_immunology": 7.334,
+      "cancer_vaccine": 13.626
+    },
+    "f1": 0.3444,
+    "rougeL": 0.2688,
+    "eos": 0.9,
+    "len": 69.24,
+    "rep4": 0.1397,
+    "params": 40566936,
+    "sec": 30
+  },
+  "dpo_best": {
+    "ref_ppl": {
+      "all": 13.648,
+      "oncology": 14.079,
+      "cancer_immunology": 9.455,
+      "cancer_vaccine": 15.761
+    },
+    "f1": 0.3002,
+    "rougeL": 0.2255,
+    "eos": 0.22,
+    "len": 116.8,
+    "rep4": 0.2263,
+    "params": 40566936,
+    "sec": 44
+  }
+}

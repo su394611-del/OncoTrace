@@ -1,0 +1,117 @@
+[
+  {
+    "id": "insulin",
+    "topic": "insulin",
+    "question": "What does insulin do in the human body?",
+    "answer": "Insulin is a hormone produced by the pancreas that regulates blood glucose levels by enabling cells to absorb glucose from the bloodstream for energy or storage.",
+    "source_url": "https://www.niddk.nih.gov/health-information/diabetes/insulin-resistance",
+    "aliases": [
+      "Insulin and blood sugar control",
+      "Insulin and blood glucose regulation"
+    ]
+  },
+  {
+    "id": "heart_chambers",
+    "topic": "heart_chambers",
+    "question": "How many chambers does the human heart have?",
+    "answer": "The human heart has four chambers: two upper atria (right and left) and two lower ventricles (right and left).",
+    "source_url": "https://www.heartfoundation.org.au/Heart-conditions/How-the-heart-works",
+    "aliases": [
+      "Name the four chambers of the heart"
+    ],
+    "required_terms": [
+      "chambers"
+    ]
+  },
+  {
+    "id": "kidneys",
+    "topic": "kidneys",
+    "question": "What is the primary function of the kidneys?",
+    "answer": "The kidneys filter waste products and excess fluid from the blood, regulate electrolyte balance, control blood pressure, and produce urine.",
+    "source_url": "https://www.kidney.org/atoz/content/about-kidneys"
+  },
+  {
+    "id": "red_cells",
+    "topic": "red_blood_cells",
+    "question": "What is the primary function of red blood cells?",
+    "answer": "Red blood cells contain hemoglobin, which binds oxygen in the lungs and transports it to tissues throughout the body.",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK538353/"
+  },
+  {
+    "id": "white_cells",
+    "topic": "white_blood_cells",
+    "question": "What is the role of white blood cells?",
+    "answer": "White blood cells (leukocytes) are part of the immune system and defend the body against infections, bacteria, viruses, and other foreign invaders.",
+    "source_url": "https://www.niaid.nih.gov/research/immune-system-overview"
+  },
+  {
+    "id": "platelets",
+    "topic": "platelets",
+    "question": "What is the function of platelets?",
+    "answer": "Platelets (thrombocytes) are cell fragments that initiate blood clotting by aggregating at sites of blood vessel injury to form a platelet plug.",
+    "source_url": "https://www.hematology.org/education/patients/blood-basics/platelets"
+  },
+  {
+    "id": "hemoglobin",
+    "topic": "hemoglobin",
+    "question": "What does hemoglobin do in the human body?",
+    "answer": "Hemoglobin is a protein in red blood cells that binds to oxygen in the lungs and carries it to tissues, and also helps transport carbon dioxide back to the lungs.",
+    "source_url": "https://medlineplus.gov/ency/article/002332.htm"
+  },
+  {
+    "id": "alveoli",
+    "topic": "alveoli",
+    "question": "What is the function of the alveoli in the lungs?",
+    "answer": "Alveoli are tiny air sacs in the lungs where oxygen passes into the blood and carbon dioxide is expelled from the blood into the air.",
+    "source_url": "https://www.lung.org/lung-health-diseases/how-lungs-work"
+  },
+  {
+    "id": "blood_pressure",
+    "topic": "blood_pressure",
+    "question": "What does blood pressure measure?",
+    "answer": "Blood pressure measures the force of blood pushing against artery walls as the heart pumps, recorded as systolic pressure over diastolic pressure (e.g., 120/80 mmHg).",
+    "source_url": "https://www.cdc.gov/bloodpressure/about.htm"
+  },
+  {
+    "id": "bacteria_viruses",
+    "topic": "bacteria_viruses",
+    "question": "What is the main difference between bacteria and viruses?",
+    "answer": "Bacteria are living single-celled organisms that can reproduce independently; viruses are non-living particles that require a host cell to replicate.",
+    "source_url": "https://www.cdc.gov/dotw/bacterial-and-viral-infections/index.html"
+  },
+  {
+    "id": "benign",
+    "topic": "benign",
+    "question": "What does the medical term benign generally mean?",
+    "answer": "Benign describes a growth, tumor, or condition that is non-cancerous and does not spread to other parts of the body.",
+    "source_url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/benign"
+  },
+  {
+    "id": "vaccines",
+    "topic": "vaccines",
+    "question": "Why are vaccines used in public health?",
+    "answer": "Vaccines train the immune system to recognize and fight specific pathogens, preventing disease spread and reducing the burden of infectious illness in populations.",
+    "source_url": "https://www.who.int/news-room/spotlight/immunization/ten-facts-on-immunization"
+  },
+  {
+    "id": "handwashing",
+    "topic": "handwashing",
+    "question": "What is the purpose of washing hands with soap?",
+    "answer": "Washing hands with soap physically removes and destroys pathogens, reducing the transmission of infections including respiratory and gastrointestinal diseases.",
+    "source_url": "https://www.who.int/health-topics/hand-hygiene"
+  },
+  {
+    "id": "sign_symptom",
+    "topic": "sign_symptom",
+    "question": "What is the difference between a symptom and a sign?",
+    "answer": "A symptom is a subjective experience reported by the patient (e.g., pain); a sign is an objective finding observed by a clinician (e.g., fever, rash).",
+    "source_url": "https://www.merriam-webster.com/medical/symptom"
+  },
+  {
+    "id": "pancreas",
+    "topic": "pancreas",
+    "question": "What does the pancreas do in digestion and metabolism?",
+    "answer": "The pancreas produces digestive enzymes (amylase, lipase, proteases) released into the small intestine and secretes insulin and glucagon to regulate blood sugar.",
+    "source_url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreas"
+  }
+]

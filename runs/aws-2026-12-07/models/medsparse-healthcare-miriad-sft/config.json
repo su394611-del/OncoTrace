@@ -1,0 +1,19 @@
+{
+  "vocab_size": 30001,
+  "hidden_size": 384,
+  "num_layers": 4,
+  "num_heads": 6,
+  "num_kv_heads": 2,
+  "intermediate_size": 768,
+  "num_experts": 4,
+  "top_k": 2,
+  "max_seq_len": 2048,
+  "rope_theta": 1000000.0,
+  "norm_eps": 1e-05,
+  "attention_mode": "global",
+  "sliding_window": 4096,
+  "attention_chunk": 128,
+  "aux_loss_coef": 0.02,
+  "tie_embeddings": false,
+  "gradient_checkpointing": true
+}

@@ -1,0 +1,6 @@
+# Install using your EXISTING CUDA-enabled qa_tester venv. Do not replace CUDA torch.
+datasets>=3,<5
+pyarrow>=17
+huggingface-hub>=0.28,<2
+safetensors>=0.5,<1
+tokenizers>=0.20,<1
