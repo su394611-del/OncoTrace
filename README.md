@@ -10,6 +10,10 @@ on MIRIAD medical Q&A, and preference optimization (DPO).
 
 MedSparse is a custom Mixtral-inspired architecture trained from scratch. It is **not** official Mistral or Mixtral weights.
 
+## Documentation
+
+Architecture flow, high-level and low-level design (with diagrams), training pipeline, results and operations: the [project wiki](https://github.com/su394611-del/OncoTrace/wiki), also in [`docs/wiki/`](docs/wiki/Home.md).
+
 ## Pipeline
 
 | Stage | Code | Docs |
