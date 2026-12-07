@@ -1,0 +1,18 @@
+[checkpoint] /data/medsparse/models/pubmed_miriad_sft/best/model.safetensors (loading safely; may use substantial CPU memory)
+[ready] 40,566,936 parameters | device=cuda | config max_seq_len=4096 | weights=154.8 MiB
+{"stage": "rows", "unique": 557789, "duplicates_removed": 59514}
+{"stage": "prompts", "train": 60000, "val": 1000, "tiers": {"cancer_vaccine": 14731, "cancer_immunology": 28799, "vaccinology": 16470, "oncology": 0, "replay": 0}}
+{"stage": "generate-val", "done": 1000, "of": 1000, "kept": 986, "eta_min": 0.0}
+{"stage": "generate-train", "done": 5206, "of": 59995, "kept": 5177, "eta_min": 19.1}
+{"stage": "generate-train", "done": 10323, "of": 59995, "kept": 10266, "eta_min": 16.7}
+{"stage": "generate-train", "done": 15489, "of": 59995, "kept": 15395, "eta_min": 14.8}
+{"stage": "generate-train", "done": 20713, "of": 59995, "kept": 20568, "eta_min": 13.0}
+{"stage": "generate-train", "done": 25747, "of": 59995, "kept": 25547, "eta_min": 11.4}
+{"stage": "generate-train", "done": 30964, "of": 59995, "kept": 30704, "eta_min": 9.6}
+{"stage": "generate-train", "done": 35957, "of": 59995, "kept": 35622, "eta_min": 7.9}
+{"stage": "generate-train", "done": 41078, "of": 59995, "kept": 40661, "eta_min": 6.3}
+{"stage": "generate-train", "done": 46128, "of": 59995, "kept": 45608, "eta_min": 4.6}
+{"stage": "generate-train", "done": 51350, "of": 59995, "kept": 50704, "eta_min": 2.9}
+{"stage": "generate-train", "done": 56408, "of": 59995, "kept": 55635, "eta_min": 1.2}
+{"stage": "generate-train", "done": 59995, "of": 59995, "kept": 59129, "eta_min": 0.0}
+{"stage": "done", "val": {"prompts": 1000, "pairs": 986, "dropped_overlap": 14, "dropped_short": 0, "skipped_unencodable": 0}, "train": {"prompts": 59995, "pairs": 59129, "dropped_overlap": 864, "dropped_short": 2, "skipped_unencodable": 5}}

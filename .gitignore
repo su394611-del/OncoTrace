@@ -1,0 +1,24 @@
+# Model weights and optimizer states live on Hugging Face, not in Git
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+# Data (download with the scripts; see README)
+datasets/
+*.parquet
+*.tgz
+*.tar
+# Python / editor
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+# Local run outputs (committed runs live under runs/)
+/models/
+/reports/
+/checkpoints/
+/hf_release/

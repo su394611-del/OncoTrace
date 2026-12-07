@@ -1,0 +1,175 @@
+{
+  "steps": 3696,
+  "best_val_loss": 0.13433,
+  "baseline": {
+    "loss": 0.69315,
+    "acc": 0.0,
+    "margin": 0.0,
+    "chosen_nll": 2.16928
+  },
+  "history": [
+    {
+      "step": 0,
+      "loss": 0.69315,
+      "acc": 0.0,
+      "margin": 0.0,
+      "chosen_nll": 2.16928
+    },
+    {
+      "step": 200,
+      "loss": 0.35108,
+      "acc": 0.91481,
+      "margin": 10.95657,
+      "chosen_nll": 2.28604
+    },
+    {
+      "step": 400,
+      "loss": 0.26763,
+      "acc": 0.93306,
+      "margin": 16.26429,
+      "chosen_nll": 2.3791
+    },
+    {
+      "step": 600,
+      "loss": 0.21687,
+      "acc": 0.94219,
+      "margin": 20.76924,
+      "chosen_nll": 2.46151
+    },
+    {
+      "step": 800,
+      "loss": 0.19014,
+      "acc": 0.94828,
+      "margin": 24.35448,
+      "chosen_nll": 2.5178
+    },
+    {
+      "step": 1000,
+      "loss": 0.17652,
+      "acc": 0.95538,
+      "margin": 26.03577,
+      "chosen_nll": 2.52778
+    },
+    {
+      "step": 1200,
+      "loss": 0.16518,
+      "acc": 0.95842,
+      "margin": 28.00052,
+      "chosen_nll": 2.55115
+    },
+    {
+      "step": 1400,
+      "loss": 0.15731,
+      "acc": 0.95639,
+      "margin": 30.23184,
+      "chosen_nll": 2.56151
+    },
+    {
+      "step": 1600,
+      "loss": 0.15145,
+      "acc": 0.95943,
+      "margin": 30.10718,
+      "chosen_nll": 2.54866
+    },
+    {
+      "step": 1800,
+      "loss": 0.14674,
+      "acc": 0.96349,
+      "margin": 30.73984,
+      "chosen_nll": 2.54276
+    },
+    {
+      "step": 2000,
+      "loss": 0.14568,
+      "acc": 0.96349,
+      "margin": 31.28997,
+      "chosen_nll": 2.52855
+    },
+    {
+      "step": 2200,
+      "loss": 0.14357,
+      "acc": 0.95943,
+      "margin": 31.9016,
+      "chosen_nll": 2.52419
+    },
+    {
+      "step": 2400,
+      "loss": 0.13942,
+      "acc": 0.96349,
+      "margin": 32.92019,
+      "chosen_nll": 2.53649
+    },
+    {
+      "step": 2600,
+      "loss": 0.1369,
+      "acc": 0.96349,
+      "margin": 33.70002,
+      "chosen_nll": 2.54091
+    },
+    {
+      "step": 2800,
+      "loss": 0.13719,
+      "acc": 0.96653,
+      "margin": 32.76619,
+      "chosen_nll": 2.52071
+    },
+    {
+      "step": 3000,
+      "loss": 0.13543,
+      "acc": 0.96146,
+      "margin": 33.99002,
+      "chosen_nll": 2.53739
+    },
+    {
+      "step": 3200,
+      "loss": 0.13526,
+      "acc": 0.96349,
+      "margin": 34.03697,
+      "chosen_nll": 2.53366
+    },
+    {
+      "step": 3400,
+      "loss": 0.13526,
+      "acc": 0.96552,
+      "margin": 33.74598,
+      "chosen_nll": 2.52388
+    },
+    {
+      "step": 3600,
+      "loss": 0.13458,
+      "acc": 0.96552,
+      "margin": 33.90303,
+      "chosen_nll": 2.52239
+    },
+    {
+      "step": 3696,
+      "loss": 0.13433,
+      "acc": 0.96552,
+      "margin": 34.29061,
+      "chosen_nll": 2.52813
+    }
+  ],
+  "settings": {
+    "cmd": "train",
+    "model_dir": "models/pubmed_miriad_sft/best",
+    "pairs": "datasets/dpo_pairs",
+    "out": "models/oncotrace_dpo",
+    "device": "cuda",
+    "seq_len": 512,
+    "beta": 0.1,
+    "lr": 2e-06,
+    "sft_alpha": 0.1,
+    "epochs": 2,
+    "batch_pairs": 32,
+    "warmup_steps": 100,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "eval_every": 200,
+    "save_every": 500,
+    "log_every": 20,
+    "max_hours": 6.0,
+    "limit": 0,
+    "bf16": true,
+    "seed": 1234
+  }
+}

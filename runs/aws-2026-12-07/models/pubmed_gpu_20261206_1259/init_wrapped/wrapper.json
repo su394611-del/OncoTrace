@@ -1,0 +1,62 @@
+{
+  "wrapper": "MedSparseGQASlidingMoEWrapper",
+  "lora_or_adapters": false,
+  "all_parameters_trainable": true,
+  "function_preserving_at_init": true,
+  "source": "models/medsparse-healthcare-miriad-sft",
+  "components": {
+    "gqa": {
+      "num_kv_heads": null
+    },
+    "sliding_window": {
+      "sliding_window": 512,
+      "global_every": 2,
+      "sinks": true,
+      "sink_init": -3.0
+    },
+    "moe": {
+      "granularity": 4,
+      "shared_expert_size": 384,
+      "bias_rate": 0.001,
+      "z_loss": 0.001
+    }
+  },
+  "parameters": 40566936,
+  "active_parameters": 33489048,
+  "query_heads": 6,
+  "kv_heads": 2,
+  "experts_per_layer": 16,
+  "experts_per_token": 8,
+  "shared_experts": 1,
+  "layer_types": [
+    "sliding",
+    "global",
+    "sliding",
+    "global"
+  ],
+  "sliding_window": 512,
+  "rope_theta": 1000000.0,
+  "max_seq_len": 4096,
+  "spec": {
+    "gqa": {
+      "num_kv_heads": null
+    },
+    "sliding": {
+      "sliding_window": 512,
+      "global_every": 2,
+      "sinks": true,
+      "sink_init": -3.0
+    },
+    "moe": {
+      "granularity": 4,
+      "shared_expert_size": 384,
+      "bias_rate": 0.001,
+      "z_loss": 0.001
+    },
+    "max_seq_len": 4096,
+    "moe_capacity_factor": 1.5,
+    "description": "PubMed continued pre-training: GQA 6q/2kv, hybrid SWA 512 + global, 16x192 routed experts top-8 + 1x384 shared expert, 4k context"
+  },
+  "kv_cache_mib_at_2048_fp16": 2.499,
+  "source_kv_cache_mib_at_2048_fp16": 4.0
+}

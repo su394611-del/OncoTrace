@@ -1,0 +1,368 @@
+{
+  "v1_released": {
+    "folder": "models/medsparse-healthcare-miriad-sft",
+    "params": 38779008,
+    "miriad_ppl": {
+      "all": 11.526,
+      "oncology": 11.477,
+      "cancer_immunology": 10.675,
+      "cancer_vaccine": 15.047
+    },
+    "miriad_gen": {
+      "f1": 0.3502,
+      "rougeL": 0.2741,
+      "eos": 1.0,
+      "rep4": 0.1316,
+      "len": 60.785
+    },
+    "medmcqa": {
+      "acc": {
+        "all": 27.6,
+        "other": 27.81,
+        "oncology": 23.56
+      },
+      "n": {
+        "all": 4160,
+        "other": 3952,
+        "oncology": 208
+      },
+      "skipped": 23
+    },
+    "pubmedqa": {
+      "acc": {
+        "all": 39.5
+      },
+      "n": {
+        "all": 1000
+      },
+      "skipped": 0
+    },
+    "mmlu_med": {
+      "acc": {
+        "all": 26.63,
+        "anatomy": 21.48,
+        "clinical_knowledge": 33.21,
+        "college_biology": 18.75,
+        "college_medicine": 27.75,
+        "medical_genetics": 27.0,
+        "professional_medicine": 26.1
+      },
+      "n": {
+        "all": 1089,
+        "anatomy": 135,
+        "clinical_knowledge": 265,
+        "college_biology": 144,
+        "college_medicine": 173,
+        "medical_genetics": 100,
+        "professional_medicine": 272
+      },
+      "skipped": 0
+    },
+    "seconds": 40
+  },
+  "pubmed_pt": {
+    "folder": "models/pubmed_gpu_20261206_1315/best",
+    "params": 40566936,
+    "miriad_ppl": {
+      "all": 9.097,
+      "oncology": 9.134,
+      "cancer_immunology": 8.177,
+      "cancer_vaccine": 10.713
+    },
+    "miriad_gen": {
+      "f1": 0.3542,
+      "rougeL": 0.2785,
+      "eos": 0.93,
+      "rep4": 0.2261,
+      "len": 74.565
+    },
+    "medmcqa": {
+      "acc": {
+        "all": 28.03,
+        "other": 27.94,
+        "oncology": 29.81
+      },
+      "n": {
+        "all": 4160,
+        "other": 3952,
+        "oncology": 208
+      },
+      "skipped": 23
+    },
+    "pubmedqa": {
+      "acc": {
+        "all": 33.7
+      },
+      "n": {
+        "all": 1000
+      },
+      "skipped": 0
+    },
+    "mmlu_med": {
+      "acc": {
+        "all": 26.81,
+        "anatomy": 22.96,
+        "clinical_knowledge": 29.81,
+        "college_biology": 23.61,
+        "college_medicine": 22.54,
+        "medical_genetics": 36.0,
+        "professional_medicine": 26.84
+      },
+      "n": {
+        "all": 1089,
+        "anatomy": 135,
+        "clinical_knowledge": 265,
+        "college_biology": 144,
+        "college_medicine": 173,
+        "medical_genetics": 100,
+        "professional_medicine": 272
+      },
+      "skipped": 0
+    },
+    "seconds": 78
+  },
+  "sft_best": {
+    "folder": "models/pubmed_miriad_sft/best",
+    "params": 40566936,
+    "miriad_ppl": {
+      "all": 9.095,
+      "oncology": 9.133,
+      "cancer_immunology": 8.179,
+      "cancer_vaccine": 10.711
+    },
+    "miriad_gen": {
+      "f1": 0.3506,
+      "rougeL": 0.2723,
+      "eos": 0.93,
+      "rep4": 0.2306,
+      "len": 74.86
+    },
+    "medmcqa": {
+      "acc": {
+        "all": 27.88,
+        "other": 27.78,
+        "oncology": 29.81
+      },
+      "n": {
+        "all": 4160,
+        "other": 3952,
+        "oncology": 208
+      },
+      "skipped": 23
+    },
+    "pubmedqa": {
+      "acc": {
+        "all": 33.8
+      },
+      "n": {
+        "all": 1000
+      },
+      "skipped": 0
+    },
+    "mmlu_med": {
+      "acc": {
+        "all": 27.0,
+        "anatomy": 23.7,
+        "clinical_knowledge": 29.06,
+        "college_biology": 24.31,
+        "college_medicine": 23.12,
+        "medical_genetics": 37.0,
+        "professional_medicine": 26.84
+      },
+      "n": {
+        "all": 1089,
+        "anatomy": 135,
+        "clinical_knowledge": 265,
+        "college_biology": 144,
+        "college_medicine": 173,
+        "medical_genetics": 100,
+        "professional_medicine": 272
+      },
+      "skipped": 0
+    },
+    "seconds": 82
+  },
+  "sft_final": {
+    "folder": "models/pubmed_miriad_sft/step_000018896",
+    "params": 40566936,
+    "miriad_ppl": {
+      "all": 10.26,
+      "oncology": 10.47,
+      "cancer_immunology": 8.438,
+      "cancer_vaccine": 10.666
+    },
+    "miriad_gen": {
+      "f1": 0.3607,
+      "rougeL": 0.2744,
+      "eos": 0.96,
+      "rep4": 0.134,
+      "len": 72.905
+    },
+    "medmcqa": {
+      "acc": {
+        "all": 26.73,
+        "other": 26.85,
+        "oncology": 24.52
+      },
+      "n": {
+        "all": 4160,
+        "other": 3952,
+        "oncology": 208
+      },
+      "skipped": 23
+    },
+    "pubmedqa": {
+      "acc": {
+        "all": 33.9
+      },
+      "n": {
+        "all": 1000
+      },
+      "skipped": 0
+    },
+    "mmlu_med": {
+      "acc": {
+        "all": 27.73,
+        "anatomy": 21.48,
+        "clinical_knowledge": 32.08,
+        "college_biology": 21.53,
+        "college_medicine": 24.28,
+        "medical_genetics": 34.0,
+        "professional_medicine": 29.78
+      },
+      "n": {
+        "all": 1089,
+        "anatomy": 135,
+        "clinical_knowledge": 265,
+        "college_biology": 144,
+        "college_medicine": 173,
+        "medical_genetics": 100,
+        "professional_medicine": 272
+      },
+      "skipped": 0
+    },
+    "seconds": 77
+  },
+  "dpo_v1": {
+    "folder": "models/oncotrace_dpo/best",
+    "params": 40566936,
+    "miriad_ppl": {
+      "all": 12.299,
+      "oncology": 12.407,
+      "cancer_immunology": 10.867,
+      "cancer_vaccine": 13.714
+    },
+    "miriad_gen": {
+      "f1": 0.2721,
+      "rougeL": 0.2041,
+      "eos": 0.62,
+      "rep4": 0.2897,
+      "len": 141.195
+    },
+    "medmcqa": {
+      "acc": {
+        "all": 27.76,
+        "other": 27.86,
+        "oncology": 25.96
+      },
+      "n": {
+        "all": 4160,
+        "other": 3952,
+        "oncology": 208
+      },
+      "skipped": 23
+    },
+    "pubmedqa": {
+      "acc": {
+        "all": 34.2
+      },
+      "n": {
+        "all": 1000
+      },
+      "skipped": 0
+    },
+    "mmlu_med": {
+      "acc": {
+        "all": 27.55,
+        "anatomy": 23.7,
+        "clinical_knowledge": 30.57,
+        "college_biology": 22.22,
+        "college_medicine": 24.28,
+        "medical_genetics": 33.0,
+        "professional_medicine": 29.41
+      },
+      "n": {
+        "all": 1089,
+        "anatomy": 135,
+        "clinical_knowledge": 265,
+        "college_biology": 144,
+        "college_medicine": 173,
+        "medical_genetics": 100,
+        "professional_medicine": 272
+      },
+      "skipped": 0
+    },
+    "seconds": 103
+  },
+  "dpo_v2": {
+    "folder": "models/oncotrace_dpo_v2/best",
+    "params": 40566936,
+    "miriad_ppl": {
+      "all": 9.281,
+      "oncology": 9.325,
+      "cancer_immunology": 8.328,
+      "cancer_vaccine": 10.833
+    },
+    "miriad_gen": {
+      "f1": 0.3528,
+      "rougeL": 0.2745,
+      "eos": 0.915,
+      "rep4": 0.1941,
+      "len": 74.94
+    },
+    "medmcqa": {
+      "acc": {
+        "all": 28.1,
+        "other": 28.14,
+        "oncology": 27.4
+      },
+      "n": {
+        "all": 4160,
+        "other": 3952,
+        "oncology": 208
+      },
+      "skipped": 23
+    },
+    "pubmedqa": {
+      "acc": {
+        "all": 33.8
+      },
+      "n": {
+        "all": 1000
+      },
+      "skipped": 0
+    },
+    "mmlu_med": {
+      "acc": {
+        "all": 26.72,
+        "anatomy": 22.22,
+        "clinical_knowledge": 29.43,
+        "college_biology": 23.61,
+        "college_medicine": 22.54,
+        "medical_genetics": 37.0,
+        "professional_medicine": 26.84
+      },
+      "n": {
+        "all": 1089,
+        "anatomy": 135,
+        "clinical_knowledge": 265,
+        "college_biology": 144,
+        "college_medicine": 173,
+        "medical_genetics": 100,
+        "professional_medicine": 272
+      },
+      "skipped": 0
+    },
+    "seconds": 79
+  }
+}

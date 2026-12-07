@@ -1,0 +1,249 @@
+[dataset] curated subset 'miriad-cancer-vaccine' (617,303 rows, 8 shards)
+[dataset] {"repo": "miriad/miriad-5.8M", "parquet_shards": 8, "rows": 617303, "compressed_bytes": 176241279, "verified_complete": true}
+[checkpoint] /data/medsparse/models/pubmed_gpu_20261206_1315/best/model.safetensors (loading safely; may use substantial CPU memory)
+[ready] 40,566,936 parameters | device=cuda | config max_seq_len=4096 | weights=154.8 MiB
+[validation] collected 64 held-out examples; no paper overlap by split rule
+[epoch] 1/1 starting after 0 emitted rows
+[train] {"step": 1, "epoch": 0, "examples": 32, "raw_in_epoch": 32, "unique_examples": 32, "last_train_ce": 2.19237, "lr": 2.0000000000000002e-07, "truncated": 0}
+[validation] step=1 completion_ce=2.310849
+[saved] /data/medsparse/models/pubmed_miriad_sft/best
+[train] {"step": 100, "epoch": 0, "examples": 3200, "raw_in_epoch": 3264, "unique_examples": 3200, "last_train_ce": 2.369991, "lr": 2e-05, "truncated": 0}
+[train] {"step": 200, "epoch": 0, "examples": 6400, "raw_in_epoch": 6524, "unique_examples": 6400, "last_train_ce": 2.168338, "lr": 4e-05, "truncated": 0}
+[train] {"step": 300, "epoch": 0, "examples": 9600, "raw_in_epoch": 9787, "unique_examples": 9600, "last_train_ce": 2.337233, "lr": 6e-05, "truncated": 0}
+[train] {"step": 400, "epoch": 0, "examples": 12800, "raw_in_epoch": 13066, "unique_examples": 12800, "last_train_ce": 2.245219, "lr": 8e-05, "truncated": 0}
+[train] {"step": 500, "epoch": 0, "examples": 16000, "raw_in_epoch": 16328, "unique_examples": 16000, "last_train_ce": 2.453851, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000000500
+[train] {"step": 600, "epoch": 0, "examples": 19200, "raw_in_epoch": 19595, "unique_examples": 19200, "last_train_ce": 2.303061, "lr": 0.0001, "truncated": 0}
+[train] {"step": 700, "epoch": 0, "examples": 22400, "raw_in_epoch": 22861, "unique_examples": 22400, "last_train_ce": 2.164047, "lr": 0.0001, "truncated": 0}
+[train] {"step": 800, "epoch": 0, "examples": 25600, "raw_in_epoch": 26134, "unique_examples": 25600, "last_train_ce": 2.458718, "lr": 0.0001, "truncated": 0}
+[train] {"step": 900, "epoch": 0, "examples": 28800, "raw_in_epoch": 29406, "unique_examples": 28800, "last_train_ce": 2.554291, "lr": 0.0001, "truncated": 0}
+[train] {"step": 1000, "epoch": 0, "examples": 32000, "raw_in_epoch": 32664, "unique_examples": 32000, "last_train_ce": 2.319544, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000001000
+[train] {"step": 1100, "epoch": 0, "examples": 35200, "raw_in_epoch": 35924, "unique_examples": 35200, "last_train_ce": 2.512309, "lr": 0.0001, "truncated": 0}
+[train] {"step": 1200, "epoch": 0, "examples": 38400, "raw_in_epoch": 39183, "unique_examples": 38400, "last_train_ce": 2.306884, "lr": 0.0001, "truncated": 0}
+[train] {"step": 1300, "epoch": 0, "examples": 41600, "raw_in_epoch": 42435, "unique_examples": 41600, "last_train_ce": 2.252116, "lr": 0.0001, "truncated": 0}
+[train] {"step": 1400, "epoch": 0, "examples": 44800, "raw_in_epoch": 45700, "unique_examples": 44800, "last_train_ce": 2.407218, "lr": 0.0001, "truncated": 0}
+[warning] Tokenizer missing <unk> for unseen characters; skipped row: Unk token `<unk>` not found in the vocabulary
+[train] {"step": 1500, "epoch": 0, "examples": 48000, "raw_in_epoch": 48971, "unique_examples": 48000, "last_train_ce": 2.301443, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000001500
+[train] {"step": 1600, "epoch": 0, "examples": 51200, "raw_in_epoch": 52235, "unique_examples": 51200, "last_train_ce": 2.371684, "lr": 0.0001, "truncated": 0}
+[train] {"step": 1700, "epoch": 0, "examples": 54400, "raw_in_epoch": 55498, "unique_examples": 54400, "last_train_ce": 2.311249, "lr": 0.0001, "truncated": 0}
+[train] {"step": 1800, "epoch": 0, "examples": 57600, "raw_in_epoch": 58761, "unique_examples": 57600, "last_train_ce": 2.361896, "lr": 0.0001, "truncated": 0}
+[train] {"step": 1900, "epoch": 0, "examples": 60800, "raw_in_epoch": 62036, "unique_examples": 60800, "last_train_ce": 2.351232, "lr": 0.0001, "truncated": 0}
+[train] {"step": 2000, "epoch": 0, "examples": 64000, "raw_in_epoch": 65298, "unique_examples": 64000, "last_train_ce": 2.14888, "lr": 0.0001, "truncated": 0}
+[validation] step=2000 completion_ce=2.427248
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000002000
+[train] {"step": 2100, "epoch": 0, "examples": 67200, "raw_in_epoch": 68565, "unique_examples": 67200, "last_train_ce": 2.395628, "lr": 0.0001, "truncated": 0}
+[train] {"step": 2200, "epoch": 0, "examples": 70400, "raw_in_epoch": 71848, "unique_examples": 70400, "last_train_ce": 2.439406, "lr": 0.0001, "truncated": 0}
+[warning] Tokenizer missing <unk> for unseen characters; skipped row: Unk token `<unk>` not found in the vocabulary
+[warning] Tokenizer missing <unk> for unseen characters; skipped row: Unk token `<unk>` not found in the vocabulary
+[train] {"step": 2300, "epoch": 0, "examples": 73600, "raw_in_epoch": 75127, "unique_examples": 73600, "last_train_ce": 2.330546, "lr": 0.0001, "truncated": 0}
+[train] {"step": 2400, "epoch": 0, "examples": 76800, "raw_in_epoch": 78397, "unique_examples": 76800, "last_train_ce": 2.233787, "lr": 0.0001, "truncated": 0}
+[train] {"step": 2500, "epoch": 0, "examples": 80000, "raw_in_epoch": 81666, "unique_examples": 80000, "last_train_ce": 2.28527, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000002500
+[train] {"step": 2600, "epoch": 0, "examples": 83200, "raw_in_epoch": 84932, "unique_examples": 83200, "last_train_ce": 2.54042, "lr": 0.0001, "truncated": 0}
+[train] {"step": 2700, "epoch": 0, "examples": 86400, "raw_in_epoch": 88207, "unique_examples": 86400, "last_train_ce": 2.451986, "lr": 0.0001, "truncated": 0}
+[train] {"step": 2800, "epoch": 0, "examples": 89600, "raw_in_epoch": 91483, "unique_examples": 89600, "last_train_ce": 2.370934, "lr": 0.0001, "truncated": 0}
+[train] {"step": 2900, "epoch": 0, "examples": 92800, "raw_in_epoch": 94749, "unique_examples": 92800, "last_train_ce": 2.563478, "lr": 0.0001, "truncated": 0}
+[train] {"step": 3000, "epoch": 0, "examples": 96000, "raw_in_epoch": 98029, "unique_examples": 96000, "last_train_ce": 2.360311, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000003000
+[train] {"step": 3100, "epoch": 0, "examples": 99200, "raw_in_epoch": 101302, "unique_examples": 99200, "last_train_ce": 2.414237, "lr": 0.0001, "truncated": 0}
+[train] {"step": 3200, "epoch": 0, "examples": 102400, "raw_in_epoch": 104566, "unique_examples": 102400, "last_train_ce": 2.23637, "lr": 0.0001, "truncated": 0}
+[train] {"step": 3300, "epoch": 0, "examples": 105600, "raw_in_epoch": 107823, "unique_examples": 105600, "last_train_ce": 2.456084, "lr": 0.0001, "truncated": 0}
+[train] {"step": 3400, "epoch": 0, "examples": 108800, "raw_in_epoch": 111093, "unique_examples": 108800, "last_train_ce": 2.349087, "lr": 0.0001, "truncated": 0}
+[train] {"step": 3500, "epoch": 0, "examples": 112000, "raw_in_epoch": 114376, "unique_examples": 112000, "last_train_ce": 2.501904, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000003500
+[train] {"step": 3600, "epoch": 0, "examples": 115200, "raw_in_epoch": 117640, "unique_examples": 115200, "last_train_ce": 2.234, "lr": 0.0001, "truncated": 0}
+[train] {"step": 3700, "epoch": 0, "examples": 118400, "raw_in_epoch": 120902, "unique_examples": 118400, "last_train_ce": 2.417121, "lr": 0.0001, "truncated": 0}
+[train] {"step": 3800, "epoch": 0, "examples": 121600, "raw_in_epoch": 124160, "unique_examples": 121600, "last_train_ce": 2.274789, "lr": 0.0001, "truncated": 0}
+[train] {"step": 3900, "epoch": 0, "examples": 124800, "raw_in_epoch": 127425, "unique_examples": 124800, "last_train_ce": 2.423889, "lr": 0.0001, "truncated": 0}
+[train] {"step": 4000, "epoch": 0, "examples": 128000, "raw_in_epoch": 130695, "unique_examples": 128000, "last_train_ce": 2.26628, "lr": 0.0001, "truncated": 0}
+[validation] step=4000 completion_ce=2.398187
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000004000
+[train] {"step": 4100, "epoch": 0, "examples": 131200, "raw_in_epoch": 133959, "unique_examples": 131200, "last_train_ce": 2.334708, "lr": 0.0001, "truncated": 0}
+[train] {"step": 4200, "epoch": 0, "examples": 134400, "raw_in_epoch": 137234, "unique_examples": 134400, "last_train_ce": 2.371249, "lr": 0.0001, "truncated": 0}
+[train] {"step": 4300, "epoch": 0, "examples": 137600, "raw_in_epoch": 140512, "unique_examples": 137600, "last_train_ce": 2.382585, "lr": 0.0001, "truncated": 0}
+[train] {"step": 4400, "epoch": 0, "examples": 140800, "raw_in_epoch": 143786, "unique_examples": 140800, "last_train_ce": 2.508082, "lr": 0.0001, "truncated": 0}
+[train] {"step": 4500, "epoch": 0, "examples": 144000, "raw_in_epoch": 147048, "unique_examples": 144000, "last_train_ce": 2.32307, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000004500
+[train] {"step": 4600, "epoch": 0, "examples": 147200, "raw_in_epoch": 150306, "unique_examples": 147200, "last_train_ce": 2.267941, "lr": 0.0001, "truncated": 0}
+[train] {"step": 4700, "epoch": 0, "examples": 150400, "raw_in_epoch": 153574, "unique_examples": 150400, "last_train_ce": 2.308581, "lr": 0.0001, "truncated": 0}
+[train] {"step": 4800, "epoch": 0, "examples": 153600, "raw_in_epoch": 156857, "unique_examples": 153600, "last_train_ce": 2.400058, "lr": 0.0001, "truncated": 0}
+[train] {"step": 4900, "epoch": 0, "examples": 156800, "raw_in_epoch": 160126, "unique_examples": 156800, "last_train_ce": 2.437324, "lr": 0.0001, "truncated": 0}
+[train] {"step": 5000, "epoch": 0, "examples": 160000, "raw_in_epoch": 163383, "unique_examples": 160000, "last_train_ce": 2.309966, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000005000
+[train] {"step": 5100, "epoch": 0, "examples": 163200, "raw_in_epoch": 166634, "unique_examples": 163200, "last_train_ce": 2.249179, "lr": 0.0001, "truncated": 0}
+[train] {"step": 5200, "epoch": 0, "examples": 166400, "raw_in_epoch": 169902, "unique_examples": 166400, "last_train_ce": 2.193381, "lr": 0.0001, "truncated": 0}
+[train] {"step": 5300, "epoch": 0, "examples": 169600, "raw_in_epoch": 173155, "unique_examples": 169600, "last_train_ce": 2.240434, "lr": 0.0001, "truncated": 0}
+[train] {"step": 5400, "epoch": 0, "examples": 172800, "raw_in_epoch": 176412, "unique_examples": 172800, "last_train_ce": 2.362535, "lr": 0.0001, "truncated": 0}
+[train] {"step": 5500, "epoch": 0, "examples": 176000, "raw_in_epoch": 179680, "unique_examples": 176000, "last_train_ce": 2.34658, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000005500
+[train] {"step": 5600, "epoch": 0, "examples": 179200, "raw_in_epoch": 182951, "unique_examples": 179200, "last_train_ce": 2.299557, "lr": 0.0001, "truncated": 0}
+[train] {"step": 5700, "epoch": 0, "examples": 182400, "raw_in_epoch": 186220, "unique_examples": 182400, "last_train_ce": 2.274485, "lr": 0.0001, "truncated": 0}
+[train] {"step": 5800, "epoch": 0, "examples": 185600, "raw_in_epoch": 189483, "unique_examples": 185600, "last_train_ce": 2.57203, "lr": 0.0001, "truncated": 0}
+[train] {"step": 5900, "epoch": 0, "examples": 188800, "raw_in_epoch": 192750, "unique_examples": 188800, "last_train_ce": 2.537386, "lr": 0.0001, "truncated": 0}
+[train] {"step": 6000, "epoch": 0, "examples": 192000, "raw_in_epoch": 196019, "unique_examples": 192000, "last_train_ce": 2.179411, "lr": 0.0001, "truncated": 0}
+[validation] step=6000 completion_ce=2.382569
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000006000
+[train] {"step": 6100, "epoch": 0, "examples": 195200, "raw_in_epoch": 199283, "unique_examples": 195200, "last_train_ce": 2.348866, "lr": 0.0001, "truncated": 0}
+[train] {"step": 6200, "epoch": 0, "examples": 198400, "raw_in_epoch": 202564, "unique_examples": 198400, "last_train_ce": 2.297279, "lr": 0.0001, "truncated": 0}
+[train] {"step": 6300, "epoch": 0, "examples": 201600, "raw_in_epoch": 205825, "unique_examples": 201600, "last_train_ce": 2.242724, "lr": 0.0001, "truncated": 0}
+[train] {"step": 6400, "epoch": 0, "examples": 204800, "raw_in_epoch": 209095, "unique_examples": 204800, "last_train_ce": 2.492793, "lr": 0.0001, "truncated": 0}
+[train] {"step": 6500, "epoch": 0, "examples": 208000, "raw_in_epoch": 212365, "unique_examples": 208000, "last_train_ce": 2.28677, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000006500
+[train] {"step": 6600, "epoch": 0, "examples": 211200, "raw_in_epoch": 215627, "unique_examples": 211200, "last_train_ce": 2.334849, "lr": 0.0001, "truncated": 0}
+[train] {"step": 6700, "epoch": 0, "examples": 214400, "raw_in_epoch": 218899, "unique_examples": 214400, "last_train_ce": 2.391596, "lr": 0.0001, "truncated": 0}
+[train] {"step": 6800, "epoch": 0, "examples": 217600, "raw_in_epoch": 222169, "unique_examples": 217600, "last_train_ce": 2.452606, "lr": 0.0001, "truncated": 0}
+[train] {"step": 6900, "epoch": 0, "examples": 220800, "raw_in_epoch": 225419, "unique_examples": 220800, "last_train_ce": 2.44581, "lr": 0.0001, "truncated": 0}
+[train] {"step": 7000, "epoch": 0, "examples": 224000, "raw_in_epoch": 228682, "unique_examples": 224000, "last_train_ce": 2.387224, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000007000
+[train] {"step": 7100, "epoch": 0, "examples": 227200, "raw_in_epoch": 231933, "unique_examples": 227200, "last_train_ce": 2.126967, "lr": 0.0001, "truncated": 0}
+[train] {"step": 7200, "epoch": 0, "examples": 230400, "raw_in_epoch": 235211, "unique_examples": 230400, "last_train_ce": 2.351036, "lr": 0.0001, "truncated": 0}
+[train] {"step": 7300, "epoch": 0, "examples": 233600, "raw_in_epoch": 238478, "unique_examples": 233600, "last_train_ce": 2.435951, "lr": 0.0001, "truncated": 0}
+[train] {"step": 7400, "epoch": 0, "examples": 236800, "raw_in_epoch": 241751, "unique_examples": 236800, "last_train_ce": 2.279238, "lr": 0.0001, "truncated": 0}
+[train] {"step": 7500, "epoch": 0, "examples": 240000, "raw_in_epoch": 245013, "unique_examples": 240000, "last_train_ce": 2.354172, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000007500
+[train] {"step": 7600, "epoch": 0, "examples": 243200, "raw_in_epoch": 248279, "unique_examples": 243200, "last_train_ce": 2.313204, "lr": 0.0001, "truncated": 0}
+[train] {"step": 7700, "epoch": 0, "examples": 246400, "raw_in_epoch": 251563, "unique_examples": 246400, "last_train_ce": 2.221858, "lr": 0.0001, "truncated": 0}
+[train] {"step": 7800, "epoch": 0, "examples": 249600, "raw_in_epoch": 254825, "unique_examples": 249600, "last_train_ce": 2.289447, "lr": 0.0001, "truncated": 0}
+[train] {"step": 7900, "epoch": 0, "examples": 252800, "raw_in_epoch": 258075, "unique_examples": 252800, "last_train_ce": 2.219876, "lr": 0.0001, "truncated": 0}
+[train] {"step": 8000, "epoch": 0, "examples": 256000, "raw_in_epoch": 261346, "unique_examples": 256000, "last_train_ce": 2.39964, "lr": 0.0001, "truncated": 0}
+[validation] step=8000 completion_ce=2.371901
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000008000
+[train] {"step": 8100, "epoch": 0, "examples": 259200, "raw_in_epoch": 264614, "unique_examples": 259200, "last_train_ce": 2.27789, "lr": 0.0001, "truncated": 0}
+[train] {"step": 8200, "epoch": 0, "examples": 262400, "raw_in_epoch": 267880, "unique_examples": 262400, "last_train_ce": 2.237936, "lr": 0.0001, "truncated": 0}
+[train] {"step": 8300, "epoch": 0, "examples": 265600, "raw_in_epoch": 271143, "unique_examples": 265600, "last_train_ce": 2.162779, "lr": 0.0001, "truncated": 0}
+[train] {"step": 8400, "epoch": 0, "examples": 268800, "raw_in_epoch": 274414, "unique_examples": 268800, "last_train_ce": 2.402969, "lr": 0.0001, "truncated": 0}
+[train] {"step": 8500, "epoch": 0, "examples": 272000, "raw_in_epoch": 277688, "unique_examples": 272000, "last_train_ce": 2.174855, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000008500
+[train] {"step": 8600, "epoch": 0, "examples": 275200, "raw_in_epoch": 280958, "unique_examples": 275200, "last_train_ce": 2.259078, "lr": 0.0001, "truncated": 0}
+[train] {"step": 8700, "epoch": 0, "examples": 278400, "raw_in_epoch": 284217, "unique_examples": 278400, "last_train_ce": 2.473624, "lr": 0.0001, "truncated": 0}
+[train] {"step": 8800, "epoch": 0, "examples": 281600, "raw_in_epoch": 287491, "unique_examples": 281600, "last_train_ce": 2.264383, "lr": 0.0001, "truncated": 0}
+[train] {"step": 8900, "epoch": 0, "examples": 284800, "raw_in_epoch": 290763, "unique_examples": 284800, "last_train_ce": 2.349758, "lr": 0.0001, "truncated": 0}
+[train] {"step": 9000, "epoch": 0, "examples": 288000, "raw_in_epoch": 294038, "unique_examples": 288000, "last_train_ce": 2.445512, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000009000
+[train] {"step": 9100, "epoch": 0, "examples": 291200, "raw_in_epoch": 297301, "unique_examples": 291200, "last_train_ce": 2.408142, "lr": 0.0001, "truncated": 0}
+[train] {"step": 9200, "epoch": 0, "examples": 294400, "raw_in_epoch": 300563, "unique_examples": 294400, "last_train_ce": 2.161796, "lr": 0.0001, "truncated": 0}
+[train] {"step": 9300, "epoch": 0, "examples": 297600, "raw_in_epoch": 303819, "unique_examples": 297600, "last_train_ce": 2.262178, "lr": 0.0001, "truncated": 0}
+[train] {"step": 9400, "epoch": 0, "examples": 300800, "raw_in_epoch": 307083, "unique_examples": 300800, "last_train_ce": 2.259938, "lr": 0.0001, "truncated": 0}
+[train] {"step": 9500, "epoch": 0, "examples": 304000, "raw_in_epoch": 310358, "unique_examples": 304000, "last_train_ce": 2.516933, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000009500
+[train] {"step": 9600, "epoch": 0, "examples": 307200, "raw_in_epoch": 313630, "unique_examples": 307200, "last_train_ce": 2.325807, "lr": 0.0001, "truncated": 0}
+[train] {"step": 9700, "epoch": 0, "examples": 310400, "raw_in_epoch": 316905, "unique_examples": 310400, "last_train_ce": 2.450895, "lr": 0.0001, "truncated": 0}
+[train] {"step": 9800, "epoch": 0, "examples": 313600, "raw_in_epoch": 320159, "unique_examples": 313600, "last_train_ce": 2.407196, "lr": 0.0001, "truncated": 0}
+[train] {"step": 9900, "epoch": 0, "examples": 316800, "raw_in_epoch": 323426, "unique_examples": 316800, "last_train_ce": 2.42853, "lr": 0.0001, "truncated": 0}
+[train] {"step": 10000, "epoch": 0, "examples": 320000, "raw_in_epoch": 326698, "unique_examples": 320000, "last_train_ce": 2.351106, "lr": 0.0001, "truncated": 0}
+[validation] step=10000 completion_ce=2.352509
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000010000
+[train] {"step": 10100, "epoch": 0, "examples": 323200, "raw_in_epoch": 329961, "unique_examples": 323200, "last_train_ce": 2.400814, "lr": 0.0001, "truncated": 0}
+[train] {"step": 10200, "epoch": 0, "examples": 326400, "raw_in_epoch": 333229, "unique_examples": 326400, "last_train_ce": 2.456303, "lr": 0.0001, "truncated": 0}
+[train] {"step": 10300, "epoch": 0, "examples": 329600, "raw_in_epoch": 336506, "unique_examples": 329600, "last_train_ce": 2.207446, "lr": 0.0001, "truncated": 0}
+[train] {"step": 10400, "epoch": 0, "examples": 332800, "raw_in_epoch": 339777, "unique_examples": 332800, "last_train_ce": 2.250348, "lr": 0.0001, "truncated": 0}
+[train] {"step": 10500, "epoch": 0, "examples": 336000, "raw_in_epoch": 343048, "unique_examples": 336000, "last_train_ce": 2.571323, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000010500
+[train] {"step": 10600, "epoch": 0, "examples": 339200, "raw_in_epoch": 346309, "unique_examples": 339200, "last_train_ce": 2.351856, "lr": 0.0001, "truncated": 0}
+[train] {"step": 10700, "epoch": 0, "examples": 342400, "raw_in_epoch": 349572, "unique_examples": 342400, "last_train_ce": 2.320754, "lr": 0.0001, "truncated": 0}
+[train] {"step": 10800, "epoch": 0, "examples": 345600, "raw_in_epoch": 352851, "unique_examples": 345600, "last_train_ce": 2.192493, "lr": 0.0001, "truncated": 0}
+[train] {"step": 10900, "epoch": 0, "examples": 348800, "raw_in_epoch": 356134, "unique_examples": 348800, "last_train_ce": 2.369462, "lr": 0.0001, "truncated": 0}
+[train] {"step": 11000, "epoch": 0, "examples": 352000, "raw_in_epoch": 359391, "unique_examples": 352000, "last_train_ce": 2.372119, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000011000
+[train] {"step": 11100, "epoch": 0, "examples": 355200, "raw_in_epoch": 362656, "unique_examples": 355200, "last_train_ce": 2.177562, "lr": 0.0001, "truncated": 0}
+[train] {"step": 11200, "epoch": 0, "examples": 358400, "raw_in_epoch": 365949, "unique_examples": 358400, "last_train_ce": 2.369591, "lr": 0.0001, "truncated": 0}
+[train] {"step": 11300, "epoch": 0, "examples": 361600, "raw_in_epoch": 369202, "unique_examples": 361600, "last_train_ce": 2.259106, "lr": 0.0001, "truncated": 0}
+[train] {"step": 11400, "epoch": 0, "examples": 364800, "raw_in_epoch": 372477, "unique_examples": 364800, "last_train_ce": 2.314957, "lr": 0.0001, "truncated": 0}
+[train] {"step": 11500, "epoch": 0, "examples": 368000, "raw_in_epoch": 375743, "unique_examples": 368000, "last_train_ce": 2.393514, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000011500
+[train] {"step": 11600, "epoch": 0, "examples": 371200, "raw_in_epoch": 379001, "unique_examples": 371200, "last_train_ce": 2.17882, "lr": 0.0001, "truncated": 0}
+[train] {"step": 11700, "epoch": 0, "examples": 374400, "raw_in_epoch": 382281, "unique_examples": 374400, "last_train_ce": 2.57624, "lr": 0.0001, "truncated": 0}
+[train] {"step": 11800, "epoch": 0, "examples": 377600, "raw_in_epoch": 385534, "unique_examples": 377600, "last_train_ce": 2.259832, "lr": 0.0001, "truncated": 0}
+[train] {"step": 11900, "epoch": 0, "examples": 380800, "raw_in_epoch": 388800, "unique_examples": 380800, "last_train_ce": 2.182038, "lr": 0.0001, "truncated": 0}
+[train] {"step": 12000, "epoch": 0, "examples": 384000, "raw_in_epoch": 392071, "unique_examples": 384000, "last_train_ce": 2.497588, "lr": 0.0001, "truncated": 0}
+[validation] step=12000 completion_ce=2.360241
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000012000
+[train] {"step": 12100, "epoch": 0, "examples": 387200, "raw_in_epoch": 395342, "unique_examples": 387200, "last_train_ce": 2.185843, "lr": 0.0001, "truncated": 0}
+[train] {"step": 12200, "epoch": 0, "examples": 390400, "raw_in_epoch": 398611, "unique_examples": 390400, "last_train_ce": 2.186998, "lr": 0.0001, "truncated": 0}
+[train] {"step": 12300, "epoch": 0, "examples": 393600, "raw_in_epoch": 401868, "unique_examples": 393600, "last_train_ce": 2.35752, "lr": 0.0001, "truncated": 0}
+[train] {"step": 12400, "epoch": 0, "examples": 396800, "raw_in_epoch": 405135, "unique_examples": 396800, "last_train_ce": 2.321493, "lr": 0.0001, "truncated": 0}
+[train] {"step": 12500, "epoch": 0, "examples": 400000, "raw_in_epoch": 408396, "unique_examples": 400000, "last_train_ce": 2.13553, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000012500
+[train] {"step": 12600, "epoch": 0, "examples": 403200, "raw_in_epoch": 411651, "unique_examples": 403200, "last_train_ce": 2.236806, "lr": 0.0001, "truncated": 0}
+[train] {"step": 12700, "epoch": 0, "examples": 406400, "raw_in_epoch": 414904, "unique_examples": 406400, "last_train_ce": 2.258599, "lr": 0.0001, "truncated": 0}
+[train] {"step": 12800, "epoch": 0, "examples": 409600, "raw_in_epoch": 418162, "unique_examples": 409600, "last_train_ce": 2.298459, "lr": 0.0001, "truncated": 0}
+[train] {"step": 12900, "epoch": 0, "examples": 412800, "raw_in_epoch": 421437, "unique_examples": 412800, "last_train_ce": 2.241342, "lr": 0.0001, "truncated": 0}
+[train] {"step": 13000, "epoch": 0, "examples": 416000, "raw_in_epoch": 424713, "unique_examples": 416000, "last_train_ce": 2.116827, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000013000
+[train] {"step": 13100, "epoch": 0, "examples": 419200, "raw_in_epoch": 427977, "unique_examples": 419200, "last_train_ce": 2.315133, "lr": 0.0001, "truncated": 0}
+[train] {"step": 13200, "epoch": 0, "examples": 422400, "raw_in_epoch": 431242, "unique_examples": 422400, "last_train_ce": 2.114097, "lr": 0.0001, "truncated": 0}
+[train] {"step": 13300, "epoch": 0, "examples": 425600, "raw_in_epoch": 434522, "unique_examples": 425600, "last_train_ce": 2.354363, "lr": 0.0001, "truncated": 0}
+[train] {"step": 13400, "epoch": 0, "examples": 428800, "raw_in_epoch": 437786, "unique_examples": 428800, "last_train_ce": 2.293422, "lr": 0.0001, "truncated": 0}
+[train] {"step": 13500, "epoch": 0, "examples": 432000, "raw_in_epoch": 441049, "unique_examples": 432000, "last_train_ce": 2.311998, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000013500
+[train] {"step": 13600, "epoch": 0, "examples": 435200, "raw_in_epoch": 444308, "unique_examples": 435200, "last_train_ce": 2.439093, "lr": 0.0001, "truncated": 0}
+[train] {"step": 13700, "epoch": 0, "examples": 438400, "raw_in_epoch": 447579, "unique_examples": 438400, "last_train_ce": 2.313279, "lr": 0.0001, "truncated": 0}
+[train] {"step": 13800, "epoch": 0, "examples": 441600, "raw_in_epoch": 450838, "unique_examples": 441600, "last_train_ce": 2.364961, "lr": 0.0001, "truncated": 0}
+[train] {"step": 13900, "epoch": 0, "examples": 444800, "raw_in_epoch": 454111, "unique_examples": 444800, "last_train_ce": 2.217123, "lr": 0.0001, "truncated": 0}
+[train] {"step": 14000, "epoch": 0, "examples": 448000, "raw_in_epoch": 457399, "unique_examples": 448000, "last_train_ce": 2.358163, "lr": 0.0001, "truncated": 0}
+[validation] step=14000 completion_ce=2.340218
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000014000
+[train] {"step": 14100, "epoch": 0, "examples": 451200, "raw_in_epoch": 460670, "unique_examples": 451200, "last_train_ce": 2.287573, "lr": 0.0001, "truncated": 0}
+[train] {"step": 14200, "epoch": 0, "examples": 454400, "raw_in_epoch": 463942, "unique_examples": 454400, "last_train_ce": 2.328362, "lr": 0.0001, "truncated": 0}
+[train] {"step": 14300, "epoch": 0, "examples": 457600, "raw_in_epoch": 467202, "unique_examples": 457600, "last_train_ce": 2.273869, "lr": 0.0001, "truncated": 0}
+[train] {"step": 14400, "epoch": 0, "examples": 460800, "raw_in_epoch": 470473, "unique_examples": 460800, "last_train_ce": 2.33975, "lr": 0.0001, "truncated": 0}
+[train] {"step": 14500, "epoch": 0, "examples": 464000, "raw_in_epoch": 473738, "unique_examples": 464000, "last_train_ce": 2.37553, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000014500
+[train] {"step": 14600, "epoch": 0, "examples": 467200, "raw_in_epoch": 477010, "unique_examples": 467200, "last_train_ce": 2.377562, "lr": 0.0001, "truncated": 0}
+[train] {"step": 14700, "epoch": 0, "examples": 470400, "raw_in_epoch": 480273, "unique_examples": 470400, "last_train_ce": 2.392702, "lr": 0.0001, "truncated": 0}
+[train] {"step": 14800, "epoch": 0, "examples": 473600, "raw_in_epoch": 483532, "unique_examples": 473600, "last_train_ce": 2.447193, "lr": 0.0001, "truncated": 0}
+[train] {"step": 14900, "epoch": 0, "examples": 476800, "raw_in_epoch": 486791, "unique_examples": 476800, "last_train_ce": 2.096131, "lr": 0.0001, "truncated": 0}
+[train] {"step": 15000, "epoch": 0, "examples": 480000, "raw_in_epoch": 490054, "unique_examples": 480000, "last_train_ce": 2.285012, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000015000
+[train] {"step": 15100, "epoch": 0, "examples": 483200, "raw_in_epoch": 493320, "unique_examples": 483200, "last_train_ce": 2.377995, "lr": 0.0001, "truncated": 0}
+[train] {"step": 15200, "epoch": 0, "examples": 486400, "raw_in_epoch": 496584, "unique_examples": 486400, "last_train_ce": 2.431648, "lr": 0.0001, "truncated": 0}
+[train] {"step": 15300, "epoch": 0, "examples": 489600, "raw_in_epoch": 499852, "unique_examples": 489600, "last_train_ce": 2.116352, "lr": 0.0001, "truncated": 0}
+[train] {"step": 15400, "epoch": 0, "examples": 492800, "raw_in_epoch": 503130, "unique_examples": 492800, "last_train_ce": 2.116487, "lr": 0.0001, "truncated": 0}
+[train] {"step": 15500, "epoch": 0, "examples": 496000, "raw_in_epoch": 506399, "unique_examples": 496000, "last_train_ce": 2.303916, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000015500
+[train] {"step": 15600, "epoch": 0, "examples": 499200, "raw_in_epoch": 509659, "unique_examples": 499200, "last_train_ce": 2.081901, "lr": 0.0001, "truncated": 0}
+[train] {"step": 15700, "epoch": 0, "examples": 502400, "raw_in_epoch": 512916, "unique_examples": 502400, "last_train_ce": 2.280584, "lr": 0.0001, "truncated": 0}
+[train] {"step": 15800, "epoch": 0, "examples": 505600, "raw_in_epoch": 516189, "unique_examples": 505600, "last_train_ce": 2.289106, "lr": 0.0001, "truncated": 0}
+[train] {"step": 15900, "epoch": 0, "examples": 508800, "raw_in_epoch": 519456, "unique_examples": 508800, "last_train_ce": 2.334615, "lr": 0.0001, "truncated": 0}
+[train] {"step": 16000, "epoch": 0, "examples": 512000, "raw_in_epoch": 522716, "unique_examples": 512000, "last_train_ce": 2.270044, "lr": 0.0001, "truncated": 0}
+[validation] step=16000 completion_ce=2.336273
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000016000
+[train] {"step": 16100, "epoch": 0, "examples": 515200, "raw_in_epoch": 525985, "unique_examples": 515200, "last_train_ce": 2.425688, "lr": 0.0001, "truncated": 0}
+[train] {"step": 16200, "epoch": 0, "examples": 518400, "raw_in_epoch": 529238, "unique_examples": 518400, "last_train_ce": 2.510727, "lr": 0.0001, "truncated": 0}
+[train] {"step": 16300, "epoch": 0, "examples": 521600, "raw_in_epoch": 532505, "unique_examples": 521600, "last_train_ce": 2.315779, "lr": 0.0001, "truncated": 0}
+[train] {"step": 16400, "epoch": 0, "examples": 524800, "raw_in_epoch": 535772, "unique_examples": 524800, "last_train_ce": 2.039456, "lr": 0.0001, "truncated": 0}
+[train] {"step": 16500, "epoch": 0, "examples": 528000, "raw_in_epoch": 539033, "unique_examples": 528000, "last_train_ce": 2.216317, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000016500
+[train] {"step": 16600, "epoch": 0, "examples": 531200, "raw_in_epoch": 542299, "unique_examples": 531200, "last_train_ce": 2.306425, "lr": 0.0001, "truncated": 0}
+[train] {"step": 16700, "epoch": 0, "examples": 534400, "raw_in_epoch": 545572, "unique_examples": 534400, "last_train_ce": 2.206496, "lr": 0.0001, "truncated": 0}
+[train] {"step": 16800, "epoch": 0, "examples": 537600, "raw_in_epoch": 548830, "unique_examples": 537600, "last_train_ce": 2.448811, "lr": 0.0001, "truncated": 0}
+[train] {"step": 16900, "epoch": 0, "examples": 540800, "raw_in_epoch": 552096, "unique_examples": 540800, "last_train_ce": 2.060856, "lr": 0.0001, "truncated": 0}
+[train] {"step": 17000, "epoch": 0, "examples": 544000, "raw_in_epoch": 555356, "unique_examples": 544000, "last_train_ce": 2.242788, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000017000
+[train] {"step": 17100, "epoch": 0, "examples": 547200, "raw_in_epoch": 558623, "unique_examples": 547200, "last_train_ce": 2.002237, "lr": 0.0001, "truncated": 0}
+[train] {"step": 17200, "epoch": 0, "examples": 550400, "raw_in_epoch": 561872, "unique_examples": 550400, "last_train_ce": 1.81667, "lr": 0.0001, "truncated": 0}
+[train] {"step": 17300, "epoch": 0, "examples": 553600, "raw_in_epoch": 565146, "unique_examples": 553600, "last_train_ce": 2.008859, "lr": 0.0001, "truncated": 0}
+[train] {"step": 17400, "epoch": 0, "examples": 556800, "raw_in_epoch": 568416, "unique_examples": 556800, "last_train_ce": 1.954236, "lr": 0.0001, "truncated": 0}
+[train] {"step": 17500, "epoch": 0, "examples": 560000, "raw_in_epoch": 571694, "unique_examples": 560000, "last_train_ce": 1.939397, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000017500
+[train] {"step": 17600, "epoch": 0, "examples": 563200, "raw_in_epoch": 574970, "unique_examples": 563200, "last_train_ce": 1.88055, "lr": 0.0001, "truncated": 0}
+[train] {"step": 17700, "epoch": 0, "examples": 566400, "raw_in_epoch": 578240, "unique_examples": 566400, "last_train_ce": 1.904733, "lr": 0.0001, "truncated": 0}
+[train] {"step": 17800, "epoch": 0, "examples": 569600, "raw_in_epoch": 581520, "unique_examples": 569600, "last_train_ce": 1.928272, "lr": 0.0001, "truncated": 0}
+[train] {"step": 17900, "epoch": 0, "examples": 572800, "raw_in_epoch": 584794, "unique_examples": 572800, "last_train_ce": 2.037556, "lr": 0.0001, "truncated": 0}
+[train] {"step": 18000, "epoch": 0, "examples": 576000, "raw_in_epoch": 588058, "unique_examples": 576000, "last_train_ce": 1.845321, "lr": 0.0001, "truncated": 0}
+[validation] step=18000 completion_ce=2.334268
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000018000
+[train] {"step": 18100, "epoch": 0, "examples": 579200, "raw_in_epoch": 591323, "unique_examples": 579200, "last_train_ce": 1.806152, "lr": 0.0001, "truncated": 0}
+[train] {"step": 18200, "epoch": 0, "examples": 582400, "raw_in_epoch": 594581, "unique_examples": 582400, "last_train_ce": 1.859846, "lr": 0.0001, "truncated": 0}
+[train] {"step": 18300, "epoch": 0, "examples": 585600, "raw_in_epoch": 597864, "unique_examples": 585600, "last_train_ce": 1.818197, "lr": 0.0001, "truncated": 0}
+[train] {"step": 18400, "epoch": 0, "examples": 588800, "raw_in_epoch": 601136, "unique_examples": 588800, "last_train_ce": 1.927911, "lr": 0.0001, "truncated": 0}
+[train] {"step": 18500, "epoch": 0, "examples": 592000, "raw_in_epoch": 604410, "unique_examples": 592000, "last_train_ce": 1.680261, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000018500
+[train] {"step": 18600, "epoch": 0, "examples": 595200, "raw_in_epoch": 607677, "unique_examples": 595200, "last_train_ce": 1.666659, "lr": 0.0001, "truncated": 0}
+[train] {"step": 18700, "epoch": 0, "examples": 598400, "raw_in_epoch": 610943, "unique_examples": 598400, "last_train_ce": 1.683612, "lr": 0.0001, "truncated": 0}
+[train] {"step": 18800, "epoch": 0, "examples": 601600, "raw_in_epoch": 614206, "unique_examples": 601600, "last_train_ce": 1.825463, "lr": 0.0001, "truncated": 0}
+[saved] /data/medsparse/models/pubmed_miriad_sft/step_000018896
+[epoch-complete] 1 | training records consumed (cumulative): 604,643
+[complete] 1 epoch(s); full SFT train examples seen 604,643; saved checkpoints in /data/medsparse/models/pubmed_miriad_sft

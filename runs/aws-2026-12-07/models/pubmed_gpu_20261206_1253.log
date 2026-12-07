@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/data/medsparse/pubmed/train_pubmed.py", line 553, in <module>
+    main()
+  File "/data/medsparse/pubmed/train_pubmed.py", line 526, in main
+    a.model_dir = str(build_wrapped_model(a))
+                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/medsparse/pubmed/train_pubmed.py", line 454, in build_wrapped_model
+    base = load_base(a.wrap_from)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/medsparse/qa_tester/medsparse_wrapper.py", line 168, in load_base
+    cfg = ModelConfig.from_json(src / "config.json")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/medsparse/qa_tester/config.py", line 117, in from_json
+    return cls(**json.loads(Path(path).read_text(encoding="utf-8")))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'models/medsparse-healthcare-miriad-sft/config.json'

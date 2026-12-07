@@ -1,0 +1,58 @@
+{
+  "step": 81,
+  "total_steps": 81,
+  "tokens_seen": 1196032,
+  "best": 6.09136,
+  "qa_baseline": 2.46737,
+  "evals": [
+    {
+      "step": 0,
+      "tokens_seen": 0,
+      "pubmed_ce": 6.70007,
+      "oncology_ce": 6.71206,
+      "cancer_vaccine_ce": null,
+      "tiers": {
+        "oncology": 6.71206,
+        "vaccinology": 6.25685,
+        "general": 6.70606
+      },
+      "qa": {
+        "cancer_vaccine": 2.54515,
+        "cancer_immunology": 2.29945,
+        "replay": 2.5616
+      },
+      "qa_ce": 2.46737,
+      "qa_within_tolerance": true
+    },
+    {
+      "step": 81,
+      "tokens_seen": 1196032,
+      "pubmed_ce": 6.11311,
+      "oncology_ce": 6.09136,
+      "cancer_vaccine_ce": null,
+      "tiers": {
+        "oncology": 6.09136,
+        "vaccinology": 5.85244,
+        "general": 6.11942
+      },
+      "qa": {
+        "cancer_vaccine": 2.58749,
+        "cancer_immunology": 2.34353,
+        "replay": 2.61846
+      },
+      "qa_ce": 2.51492,
+      "qa_within_tolerance": true
+    }
+  ],
+  "saved_at_step": 81,
+  "metrics": {},
+  "elapsed_min": 0.4,
+  "stage": "pubmed-continued-pretraining",
+  "tier_sampling": {
+    "cancer_vaccine": 0.013758442260494323,
+    "cancer_immunology": 0.00420459128876738,
+    "oncology": 0.18019309126129485,
+    "vaccinology": 0.03625216484801775,
+    "general": 0.7655917103414257
+  }
+}
