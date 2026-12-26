@@ -85,6 +85,10 @@ Full results: [`runs/aws-2026-12-07/reports/bench_medsparse/`](runs/aws-2026-12-
 
 Datasets are downloaded by the scripts and are not stored here. Each dataset keeps its own license.
 
+## Technical report
+
+Shukla, S. (2026). *MedSparse OncoTrace: A 40.6M-Parameter Sparse Mixture-of-Experts Language Model for Cancer-Vaccine Literature, Built from Scratch*. Zenodo. [zenodo.org/records/24949583](https://zenodo.org/records/24949583) · DOI [10.5281/zenodo.24949583](https://doi.org/10.5281/zenodo.24949583) · ORCID [0009-0008-1660-1544](https://orcid.org/0009-0008-1660-1544)
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
