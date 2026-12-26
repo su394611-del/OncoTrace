@@ -1,1 +1,1 @@
-OncoTrace and MedSparse are research software from Sudhanshu Shukla's AI Lab. **Not medical advice.** MedSparse is a custom Mixtral-inspired model trained from scratch, not official Mistral or Mixtral weights. Apache License 2.0.
+MedSparse OncoTrace and the MedSparse models are research software from Sudhanshu Shukla's AI Lab. **Not medical advice.** MedSparse is a custom Mixtral-inspired model trained from scratch, not official Mistral or Mixtral weights. Apache License 2.0.

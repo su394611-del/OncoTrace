@@ -1,4 +1,4 @@
-# OncoTrace alignment: DPO on the MedSparse SFT model (full-parameter, no LoRA)
+# MedSparse OncoTrace alignment: DPO on the SFT model (full-parameter, no LoRA)
 
 `dpo/dpo_medsparse.py` is the RLHF stage after PubMed continued pre-training and MIRIAD SFT.
 It uses Direct Preference Optimization (DPO), so it needs no separate reward model and no PPO.

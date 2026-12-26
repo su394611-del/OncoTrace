@@ -33,7 +33,7 @@ flowchart TB
 
     subgraph OUT["Release"]
         HF[["Hugging Face model repo<br/>weights + medsparse/ code + card"]]
-        GH[["GitHub OncoTrace<br/>code + run records + wiki"]]
+        GH[["GitHub MedSparse OncoTrace<br/>code + run records + wiki"]]
     end
 
     MIRIAD --> SPLIT --> S1

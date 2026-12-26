@@ -1,6 +1,6 @@
-# OncoTrace
+# MedSparse OncoTrace
 
-OncoTrace is a research prototype from [Sudhanshu Shukla's AI Lab](https://su394611-del.github.io) for reviewing
+MedSparse OncoTrace is a research prototype from [Sudhanshu Shukla's AI Lab](https://su394611-del.github.io) for reviewing
 published evidence on **cancer vaccines and oncology**. It trains and evaluates **MedSparse**, a small custom sparse
 Mixture-of-Experts language model built from scratch, through continued pre-training on PubMed, supervised fine-tuning
 on MIRIAD medical Q&A, and preference optimization (DPO).

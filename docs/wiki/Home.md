@@ -1,6 +1,6 @@
-# OncoTrace Wiki
+# MedSparse OncoTrace Wiki
 
-OncoTrace is a research prototype for reviewing published evidence on **cancer vaccines and oncology**. It trains,
+MedSparse OncoTrace is a research prototype for reviewing published evidence on **cancer vaccines and oncology**. It trains,
 aligns and evaluates **MedSparse**, a small sparse Mixture-of-Experts language model built from scratch in native
 PyTorch (custom Mixtral-inspired architecture, not official Mistral/Mixtral weights).
 

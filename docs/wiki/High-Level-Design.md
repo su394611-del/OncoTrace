@@ -21,7 +21,7 @@ flowchart LR
     GCP["Google Cloud<br/>TPU v6e-8 / v5e-8<br/>curriculum SFT"]
     HFD[("Hugging Face datasets<br/>MIRIAD, MedRAG/PubMed,<br/>MedMCQA, PubMedQA, MMLU")]
     HFM[["Hugging Face model repo<br/>medsparse-oncotrace-dpo-v2"]]
-    GH[["GitHub<br/>OncoTrace code, runs, wiki"]]
+    GH[["GitHub<br/>MedSparse OncoTrace code, runs, wiki"]]
     SITE["AI Lab website<br/>su394611-del.github.io"]
 
     R -- "PowerShell, AWS CLI, gcloud" --> PC
