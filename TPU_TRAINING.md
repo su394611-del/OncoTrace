@@ -17,12 +17,15 @@ Examples average 138 tokens (95th percentile 195), so the trainer uses `--seq-le
 # once: wrap the MIRIAD model
 python -m qa_tester.medsparse_wrapper build --src hf_release\medsparse-healthcare-miriad-sft --out models\medsparse_miriad_gqa_swa_moe
 
+# your Google Cloud project (or pass -Project <project-id> to each script)
+$env:GOOGLE_CLOUD_PROJECT = "<project-id>"
+
 # launch (use the zone where your v6e-8 / v5e quota is)
 .\tpu\launch_tpu.ps1 -Zone <zone> -MaxHours 2.5                              # v6e-8
 .\tpu\launch_tpu.ps1 -Zone <zone> -Accelerator v5litepod-8 -MaxHours 3       # v5e-8
 
 # watch
-gcloud compute tpus tpu-vm ssh medsparse-cv --zone=<zone> --project=codemind-516306 --command='tail -f ~/medsparse/run.out'
+gcloud compute tpus tpu-vm ssh medsparse-cv --zone=<zone> --project=<project-id> --command='tail -f ~/medsparse/run.out'
 
 # when the log shows "[tpu] DONE": download results and delete the TPU
 .\tpu\fetch_results.ps1 -Zone <zone> -Delete
