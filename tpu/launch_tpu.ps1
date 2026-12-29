@@ -15,7 +15,7 @@ Examples
 Then: .\tpu\fetch_results.ps1 -Zone <same zone>   (add -Delete to remove the TPU afterwards)
 #>
 param(
-  [string]$Project = "codemind-516306",
+  [string]$Project = $env:GOOGLE_CLOUD_PROJECT,
   [Parameter(Mandatory = $true)][string]$Zone,
   [ValidateSet("v6e-8", "v5litepod-8")][string]$Accelerator = "v6e-8",
   [ValidateSet("cancer-vaccine", "pubmed")][string]$Job = "cancer-vaccine",
@@ -25,6 +25,7 @@ param(
   [switch]$Spot
 )
 $ErrorActionPreference = "Stop"
+if (-not $Project) { throw "Set your Google Cloud project: pass -Project <id> or set `$env:GOOGLE_CLOUD_PROJECT." }
 $Runtime = if ($Accelerator -eq "v6e-8") { "v2-alpha-tpuv6e" } else { "v2-alpha-tpuv5-lite" }
 $Root = Split-Path -Parent $PSScriptRoot
 if (-not $TpuName) { $TpuName = if ($Job -eq "pubmed") { "medsparse-pubmed" } else { "medsparse-cv" } }

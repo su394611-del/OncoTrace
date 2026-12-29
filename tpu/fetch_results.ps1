@@ -3,12 +3,13 @@ Download the finished TPU run into MedSparse\models\ and optionally delete the T
   .\tpu\fetch_results.ps1 -Zone <zone> [-Delete]
 #>
 param(
-  [string]$Project = "codemind-516306",
+  [string]$Project = $env:GOOGLE_CLOUD_PROJECT,
   [Parameter(Mandatory = $true)][ValidatePattern('^[a-z0-9-]+$')][string]$Zone,
   [ValidatePattern('^[a-zA-Z0-9_-]+$')][string]$TpuName = "medsparse-cv",
   [switch]$Delete
 )
 $ErrorActionPreference = "Stop"
+if (-not $Project) { throw "Set your Google Cloud project: pass -Project <id> or set `$env:GOOGLE_CLOUD_PROJECT." }
 $Root = Split-Path -Parent $PSScriptRoot
 $Dest = Join-Path $Root "models"
 $Local = Join-Path $env:TEMP ("medsparse_results_{0}.tgz" -f [guid]::NewGuid().ToString("N").Substring(0,8))
